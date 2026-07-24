@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>FlexFit — Gym Accessories</title>
+
+  <!-- Our own stylesheet -->
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <!--  HEADER  -->
+  <header class="site-header">
+    <div class="header-inner">
+
+      <a href="index.html" class="logo"><img src="assets/logo/image 9.png" alt="FlexFit Logo"></a>
+
+      <nav class="main-nav">
+        <a href="index.html">Home</a>
+        <a href="shop.html">Shop</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+
+      <button class="cart-toggle" id="cartToggle">
+        🛒 <span id="cartCount">0</span>
+      </button>
+
+    </div>
+  </header>
+
+  <!--  HERO SECTION  -->
+  <section class="hero">
+    <div class="hero-text">
+      <p class="hero-eyebrow">Train harder. Recover smarter.</p>
+      <h1>Gym gear that works as hard as you do.</h1>
+      <p class="hero-sub">Dumbbells, bands, mats and more — built for home workouts and real results.</p>
+      <a href="shop.html" class="btn-primary">Shop Now</a>
+    </div>
+  </section>
+
+  <!-- FEATURED PRODUCTS (a taste of the full shop)   -->
+  <section class="shop">
+    <div class="shop-heading">
+      <h2>Popular Right Now</h2>
+      <p>A few favorites — see everything in the full shop.</p>
+    </div>
+
+    <div class="product-grid">
+
+      <div class="product-card" data-name="Adjustable Dumbbell Set" data-price="49.99">
+        <img src="assets/images/image 1.jpg" alt="Adjustable Dumbbell Set" />
+        <h3>Adjustable Dumbbell Set</h3>
+        <p class="price">$49.99</p>
+        <button class="btn-add-cart">Add to Cart</button>
+      </div>
+
+      <div class="product-card" data-name="Kettlebell 8kg" data-price="34.99">
+        <img src="assets/images/image 2.jpg" alt="Kettlebell 8kg" />
+        <h3>Kettlebell 8kg</h3>
+        <p class="price">$34.99</p>
+        <button class="btn-add-cart">Add to Cart</button>
+      </div>
+
+      <div class="product-card" data-name="Yoga Mat" data-price="24.99">
+        <img src="assets/images/image 3.jpg" alt="Yoga Mat" />
+        <h3>Yoga Mat</h3>
+        <p class="price">$24.99</p>
+        <button class="btn-add-cart">Add to Cart</button>
+      </div>
+
+    </div>
+
+    <a href="shop.html" class="btn-primary">View Full Shop</a>
+  </section>
+
+  <!--  FOOTER  -->
+  <footer class="site-footer">
+    <p> 2026 FlexFit. </p>
+  </footer>
+
+   <div class="cart-overlay" id="cartOverlay"></div>
+
+  <aside class="cart-panel" id="cartPanel">
+    <div class="cart-panel-header">
+      <h3>Your Cart</h3>
+      <button class="cart-close" id="cartClose">items</button>
+    </div>
+
+    <div class="cart-items" id="cartItems">
+      <!-- Cart items get inserted here by JavaScript -->
+    </div>
+
+    <div class="cart-footer">
+      <div class="cart-total-row">
+        <span>Total</span>
+        <span id="cartTotal">$0.00</span>
+      </div>
+      <button class="btn-primary" id="checkoutBtn" style="width: 100%;">Checkout</button>
+      <p id="checkoutStatus" class="checkout-status"></p>
+    </div>
+  </aside>
+
+  <!-- Our own JavaScript file -->
+  <script src="js/script.js"></script>
+</body>
+</html>
